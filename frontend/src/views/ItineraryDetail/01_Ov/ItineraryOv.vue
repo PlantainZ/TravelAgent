@@ -507,7 +507,7 @@ onMounted(async () => {
 
 
 const goBack = () => {
-  router.push('/')
+  router.push('/home')
 }
 
 // // 点击侧边栏 滚动到指定区域

@@ -7,16 +7,31 @@ import 'ant-design-vue/dist/reset.css' // 2. 把 Ant Design 的样式搬进来
 
 import App from './App.vue'
 import Home from './views/Home/Home.vue'
+import Login from '@/views/ItineraryDetail/00_Login/Login.vue'
+import PsnlCnter from '@/views/ItineraryDetail/00_PsnlCnter/PsnlCnter.vue'
 import TestRouter from './views/testRouter.vue'
 import TestRouterComponent from './views/testRouterComponent.vue'
 
 const router = createRouter({
   history: createWebHistory(),
   routes: [
+    // 登录页：访问站点根路径（localhost:5173）时第一个显示的页面
     {
       path: '/',
+      name: 'loginPage',
+      component: Login
+    },
+    // 原首页：登录成功后跳转到这里（Home.vue）
+    {
+      path: '/home',
       name: 'homePage',
       component: Home
+    },
+    // 个人中心：登录成功后跳转到这里（PsnlCnter.vue）
+    {
+      path: '/PsnlCnter',
+      name: 'PsnlCnter',
+      component: PsnlCnter
     },
     // {
     //   path: '/result',
